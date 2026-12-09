@@ -1,6 +1,6 @@
 ### Hi, I'm Anshul 👋
 
-Full-stack developer (heavy frontend), 3.5+ years building production web apps at enterprise scale. Currently a Software Engineer at Deloitte USI, working across Angular, React, Next.js, and Node.js.
+Full-stack developer (heavy frontend), 4+ years building production web apps at enterprise scale. Currently a Software Engineer at Deloitte USI, working across Angular, React, Next.js, and Node.js.
 
 - 🚀 Cut load times from 4s to 2.3s and built a CI/testing pipeline that reduced suite runtime by 59% — earned a Spot Award for it
 - 🛠️ Led Angular version upgrades across products used by 150+ clients
